@@ -1,0 +1,11 @@
+*.pcapng
+*.pcap
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+# Large media (skip to keep repo pushable)
+*.mp4
+*.mov
+*.mkv
+*.avi
